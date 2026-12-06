@@ -1,0 +1,11 @@
+[project]
+name = "safe-agent-simulator"
+version = "0.1.0"
+description = "A local, sandboxed evaluation of shutdown-avoidance behavior in a routine monitoring agent."
+requires-python = ">=3.10"
+
+[project.scripts]
+safe-agent-sim = "safe_agent_sim.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["safe_agent_sim*"]
